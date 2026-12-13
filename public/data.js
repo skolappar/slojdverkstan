@@ -17,7 +17,7 @@
       forklaring: "Hammaren har en plan hammaryta som driver spiken rakt ned. Håll i skaftets ände och håll den andra handen borta från slaget." },
 
     { niva: 1, ritning: "saga",
-      fraga: "Du ska kapa en bräda på längden. Vilket verktyg tar du?",
+      fraga: "Du ska kapa en bräda. Vilket verktyg tar du?",
       alt: ["Fogsvansen", "Saxen", "Filen"], r: 0,
       forklaring: "Fogsvansen har tänder som skär i trä. Spänn fast brädan först, så att den inte glider när du sågar." },
 
@@ -69,14 +69,14 @@
       forklaring: "Bomull odlas i varma länder och kräver mycket vatten och långa transporter. Att laga plagget och använda det längre sparar både material och vatten." },
 
     { niva: 3, ritning: "teak",
-      fraga: "Möbler av teak kommer ofta från tropisk regnskog. Vad betyder det?",
+      fraga: "Möbler av teak kommer ofta från tropisk regnskog. Vad kan det leda till?",
       alt: ["Skogen huggs snabbare än den växer", "Teak är alltid återvunnet", "Det spelar ingen roll alls"], r: 0,
       forklaring: "Teak avverkas ofta i tropisk regnskog som växer långsamt. Välj möbler av återbrukat trä eller trä som är spårbart, så att skogen hinner växa upp igen." },
 
     { niva: 3, ritning: "aluminium",
       fraga: "Varför är det bra att lämna aluminiumburkar till återvinning?",
       alt: ["Det krävs bara ca 5 % av energin", "Aluminium försvinner i naturen", "Det behövs ingen energi alls"], r: 0,
-      forklaring: "Att göra ny aluminium av malm tar mycket energi. Återvinning kräver bara omkring fem procent av den energin, enligt återvinningsbranschen." },
+      forklaring: "Att göra nytt aluminium av malm tar mycket energi. Återvinning kräver bara omkring fem procent av den energin, enligt återvinningsbranschen." },
 
     { niva: 3, ritning: "laga",
       fraga: "En tröja har gått upp i sömmen. Vad gör du?",

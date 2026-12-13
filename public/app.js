@@ -108,9 +108,12 @@
         a = i * Math.PI / 3.5;
         s += lin(500 + Math.cos(a) * 22, 86 + Math.sin(a) * 22, 500 + Math.cos(a) * 34, 86 + Math.sin(a) * 34, "#9fc0d0", 3);
       }
-      s += '<path d="M230 130 q-30 0 -30 32 v34 q0 20 18 20 h10 v44 q0 26 28 26 h60 q28 0 28 -26 v-44 h10 q18 0 18 -20 v-34 q0 -32 -30 -32 h-20 v-14 q0 -16 -18 -16 h-16 q-18 0 -18 16 v14 z" fill="' + ROD + '"/>' +
-        r(238, 208, 96, 16, "#f0d7c4") + r(238, 244, 96, 16, "#f0d7c4") +
-        '<path d="M250 292 q30 14 60 0" stroke="#f0d7c4" stroke-width="4" fill="none"/>' +
+      s += '<ellipse cx="236" cy="186" rx="22" ry="42" transform="rotate(-32 236 186)" fill="' + ROD + '"/>' +
+        '<path d="M250 250 V150 Q250 92 302 92 Q354 92 354 150 V250 Z" fill="' + ROD + '"/>' +
+        r(262, 150, 80, 12, "#f0d7c4") + r(262, 178, 80, 12, "#f0d7c4") +
+        r(242, 244, 120, 50, "#f0d7c4", 8) +
+        lin(262, 252, 262, 286, "#d9b8a3", 3) + lin(282, 252, 282, 286, "#d9b8a3", 3) + lin(302, 252, 302, 286, "#d9b8a3", 3) +
+        lin(322, 252, 322, 286, "#d9b8a3", 3) + lin(342, 252, 342, 286, "#d9b8a3", 3) +
         txt(300, 356, "en vante", 17, "#4a5a62", 400);
       return s;
     },
@@ -182,11 +185,13 @@
     },
     laga: function () {
       return bank() +
-        '<path d="M180 150 q-40 0 -40 34 l-10 96 q0 20 20 20 h30 l10 -60 v110 h40 v-110 h20 v110 h40 v-110 l10 60 h30 q20 0 20 -20 l-10 -96 q0 -34 -40 -34 z" fill="#c9a0a8"/>' +
-        lin(300, 200, 300, 300, "#8f6f78", 2, "10 8") +
-        '<path d="M286 236 q14 18 28 0" stroke="' + ROD + '" stroke-width="3" fill="none"/>' +
-        '<path d="M300 300 q16 22 32 4" stroke="' + ROD + '" stroke-width="3" fill="none"/>' +
-        lin(330, 306, 366, 336, ROD, 3) +
+        '<path d="M240 96 l-90 40 -30 130 h46 l24 -96 v122 h220 v-122 l24 96 h46 l-30 -130 -90 -40 q-60 34 -120 0 z" fill="#c9a0a8"/>' +
+        r(190, 272, 220, 20, "#b88a93") + r(120, 258, 46, 12, "#b88a93") + r(434, 258, 46, 12, "#b88a93") +
+        '<path d="M270 96 q30 22 60 0" stroke="#b88a93" stroke-width="6" fill="none"/>' +
+        '<path d="M410 176 l-12 14 12 14 -12 14 12 14 z" fill="#efe6d2"/>' +
+        lin(410, 176, 410, 232, ROD, 2, "6 5") +
+        '<path d="M410 232 q30 6 52 -14" stroke="' + ROD + '" stroke-width="3" fill="none"/>' +
+        lin(462, 218, 500, 182, "#8d969b", 4) +
         txt(300, 372, "en söm har brustit", 16, "#5d4a33", 400);
     },
     saga_saker: function () {
